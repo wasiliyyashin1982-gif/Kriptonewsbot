@@ -1,0 +1,144 @@
+{
+  "feeds": [
+    {
+      "name": "FOMC Calendar & Decisions",
+      "url": "https://www.federalreserve.gov/feeds/monetary.xml",
+      "keywords": [
+        "FOMC",
+        "meeting",
+        "decision",
+        "interest rate",
+        "rate decision"
+      ],
+      "limit": 20,
+      "enabled": true,
+      "type": "official",
+      "importance": "CRITICAL"
+    },
+    {
+      "name": "Federal Reserve Economic Calendar",
+      "url": "https://www.federalreserve.gov/feeds/news.xml",
+      "keywords": [
+        "CPI",
+        "PPI",
+        "employment",
+        "inflation",
+        "economic data",
+        "unemployment"
+      ],
+      "limit": 20,
+      "enabled": true,
+      "type": "official",
+      "importance": "CRITICAL"
+    },
+    {
+      "name": "St. Louis Fed Economic Data",
+      "url": "https://www.stlouisfed.org/feeds/news-and-insights",
+      "keywords": [
+        "economic calendar",
+        "data release",
+        "inflation",
+        "employment",
+        "GDP"
+      ],
+      "limit": 15,
+      "enabled": true,
+      "type": "official",
+      "importance": "HIGH"
+    },
+    {
+      "name": "CoinDesk - Market & Fed",
+      "url": "https://www.coindesk.com/feed",
+      "keywords": [
+        "FOMC",
+        "interest rate",
+        "inflation",
+        "CPI",
+        "PPI",
+        "Fed",
+        "economic calendar"
+      ],
+      "limit": 20,
+      "enabled": true,
+      "type": "analytics",
+      "importance": "HIGH"
+    },
+    {
+      "name": "Crypto Briefing - Predictions",
+      "url": "https://cryptobriefing.com/feed",
+      "keywords": [
+        "forecast",
+        "prediction",
+        "outlook",
+        "bullish",
+        "bearish",
+        "market prediction"
+      ],
+      "limit": 15,
+      "enabled": true,
+      "type": "analytics",
+      "importance": "MEDIUM"
+    },
+    {
+      "name": "CoinTelegraph Analysis",
+      "url": "https://cointelegraph.com/rss",
+      "keywords": [
+        "forecast",
+        "prediction",
+        "outlook",
+        "analysis",
+        "volatility ahead"
+      ],
+      "limit": 15,
+      "enabled": true,
+      "type": "analytics",
+      "importance": "MEDIUM"
+    },
+    {
+      "name": "Blockchain.News - Events",
+      "url": "https://blockchain.news/rss",
+      "keywords": [
+        "upcoming",
+        "scheduled",
+        "event",
+        "conference",
+        "regulation",
+        "SEC hearing"
+      ],
+      "limit": 15,
+      "enabled": true,
+      "type": "analytics",
+      "importance": "MEDIUM"
+    },
+    {
+      "name": "Trading Economics - Economic Calendar",
+      "url": "https://tradingeconomics.com/rss/feeds/events.rss",
+      "keywords": [
+        "CPI",
+        "PPI",
+        "unemployment",
+        "GDP",
+        "inflation",
+        "interest rate decision"
+      ],
+      "limit": 20,
+      "enabled": true,
+      "type": "official",
+      "importance": "CRITICAL"
+    }
+  ],
+  "schedule": {
+    "weekly_preview": {
+      "day": "Monday",
+      "time": "10:00",
+      "type": "week_ahead_summary"
+    },
+    "timezone": "Europe/Moscow"
+  },
+  "commands": {
+    "preview": "Get week ahead economic calendar and crypto events",
+    "latest": "Get latest news right now",
+    "alerts": "Get only critical events (high volatility impact)"
+  },
+  "description": "Weekly Crypto-Economic Preview Bot - Shows upcoming FOMC meetings, economic data releases, and market-moving events that could affect volatility"
+}

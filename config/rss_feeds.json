@@ -1,0 +1,43 @@
+{
+  "feeds": [
+    {
+      "name": "CoinTelegraph",
+      "url": "https://cointelegraph.com/rss",
+      "keywords": ["Bitcoin", "Ethereum", "volatility", "crash", "pump", "regulation", "SEC", "CFTC", "Bitcoin ETF"],
+      "limit": 15,
+      "enabled": true
+    },
+    {
+      "name": "CoinDesk",
+      "url": "https://www.coindesk.com/feed",
+      "keywords": ["Bitcoin", "Ethereum", "market", "trading", "volatility", "Fed", "interest rate", "inflation"],
+      "limit": 15,
+      "enabled": true
+    },
+    {
+      "name": "Decrypt",
+      "url": "https://decrypt.co/feed",
+      "keywords": ["Bitcoin", "Ethereum", "crash", "rally", "volatility", "market"],
+      "limit": 10,
+      "enabled": true
+    },
+    {
+      "name": "BeInCrypto",
+      "url": "https://beincrypto.com/feed",
+      "keywords": ["Bitcoin", "Ethereum", "price", "crash", "pump", "market"],
+      "limit": 10,
+      "enabled": true
+    },
+    {
+      "name": "NewsBTC",
+      "url": "https://newsbtc.com/feed",
+      "keywords": ["Bitcoin", "price", "analysis", "volatility", "crash"],
+      "limit": 10,
+      "enabled": true
+    }
+  ],
+  "schedule": {
+    "times": ["08:00", "13:00", "18:00"],
+    "timezone": "Europe/Samara"
+  }
+}

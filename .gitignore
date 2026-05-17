@@ -1,0 +1,12 @@
+config/.env
+config/*.env
+*.env
+logs/
+data/
+*.zip
+*.tar.gz
+*.log
+__pycache__/
+*.py[cod]
+test_out.txt
+

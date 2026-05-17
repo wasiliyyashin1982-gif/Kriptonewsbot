@@ -1,0 +1,107 @@
+{
+  "feeds": [
+    {
+      "name": "CoinTelegraph",
+      "url": "https://cointelegraph.com/rss",
+      "keywords": ["Bitcoin", "Ethereum", "volatility", "crash", "pump", "regulation", "SEC", "CFTC", "Bitcoin ETF"],
+      "limit": 15,
+      "enabled": true
+    },
+    {
+      "name": "CoinDesk",
+      "url": "https://www.coindesk.com/feed",
+      "keywords": ["Bitcoin", "Ethereum", "market", "trading", "volatility", "Fed", "interest rate", "inflation"],
+      "limit": 15,
+      "enabled": true
+    },
+    {
+      "name": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/feed",
+      "keywords": ["Bitcoin", "Ethereum", "market", "trading", "regulations", "volatility"],
+      "limit": 12,
+      "enabled": true
+    },
+    {
+      "name": "Decrypt",
+      "url": "https://decrypt.co/feed",
+      "keywords": ["Bitcoin", "Ethereum", "crash", "rally", "volatility", "market"],
+      "limit": 10,
+      "enabled": true
+    },
+    {
+      "name": "The Block",
+      "url": "https://theblock.co/rss.xml",
+      "keywords": ["Bitcoin", "Ethereum", "market", "trading", "regulations"],
+      "limit": 10,
+      "enabled": true
+    },
+    {
+      "name": "BeInCrypto",
+      "url": "https://beincrypto.com/feed",
+      "keywords": ["Bitcoin", "Ethereum", "price", "crash", "pump", "market"],
+      "limit": 10,
+      "enabled": true
+    },
+    {
+      "name": "NewsBTC",
+      "url": "https://newsbtc.com/feed",
+      "keywords": ["Bitcoin", "price", "analysis", "volatility", "crash"],
+      "limit": 10,
+      "enabled": true
+    },
+    {
+      "name": "Blockchain.News",
+      "url": "https://blockchain.news/rss",
+      "keywords": ["Bitcoin", "Ethereum", "regulation", "market", "trading"],
+      "limit": 10,
+      "enabled": true
+    },
+    {
+      "name": "Federal Reserve Press Releases",
+      "url": "https://www.federalreserve.gov/feeds/monetary.xml",
+      "keywords": ["FOMC", "interest rate", "federal funds", "inflation", "monetary policy"],
+      "limit": 15,
+      "enabled": true
+    },
+    {
+      "name": "St. Louis Fed Blog",
+      "url": "https://www.stlouisfed.org/feeds/news-and-insights",
+      "keywords": ["inflation", "interest rate", "FOMC", "monetary policy", "economic"],
+      "limit": 10,
+      "enabled": true
+    },
+    {
+      "name": "CryptoPotato",
+      "url": "https://cryptopotato.com/feed",
+      "keywords": ["Bitcoin", "Ethereum", "price", "volatility", "trading"],
+      "limit": 10,
+      "enabled": true
+    },
+    {
+      "name": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/feed",
+      "keywords": ["Bitcoin", "volatility", "price", "market", "analysis"],
+      "limit": 10,
+      "enabled": true
+    },
+    {
+      "name": "Crypto News",
+      "url": "https://crypto.news/feed",
+      "keywords": ["Bitcoin", "Ethereum", "price", "crash", "rally", "regulation"],
+      "limit": 12,
+      "enabled": true
+    },
+    {
+      "name": "Inside Bitcoins",
+      "url": "https://insidebitcoins.com/feed",
+      "keywords": ["Bitcoin", "Ethereum", "price", "crash", "trading"],
+      "limit": 10,
+      "enabled": true
+    }
+  ],
+  "schedule": {
+    "times": ["06:00", "12:00", "18:00", "00:00"],
+    "timezone": "Europe/Moscow"
+  },
+  "description": "Cryptocurrency and Financial Markets Monitor - Tracks Bitcoin/Ethereum volatility, FOMC decisions, Fed interest rates, and market-moving events"
+}
